@@ -9,8 +9,11 @@
 
 
 - Error Handling 
-
-
-
-
 */
+
+/**
+    Traditional API
+    Rest API
+    GraphQL API
+    RPC
+ */
