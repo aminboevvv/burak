@@ -1,20 +1,42 @@
+// MITASK- P
+
+// bu function da object qabul qilinib, shu object array sifatida qaytariilishi kerak 
+
+function objectToArray(obj) {
+    const result = []
+
+    for (const keys of Object.keys(obj)) {
+        const values = obj[keys]
+        result.push([keys, values])
+    }
+    return result;
+}
+
+console.log(objectToArray({a: 10, b: 20}));
+
+
+
+
+
+
+
 // MITASK - O
 // bu taskda arraydagi boshqa elementlar bn birga qatnashgan sonlarning umumiy hisobini return qilish kerak
 
  
-function calculateSumOfNumbers(numbers) {
-    const result = numbers.reduce((total, curValue) => {
-        if (typeof curValue === "number") {
-            return total + curValue;
-        }
+// function calculateSumOfNumbers(numbers) {
+//     const result = numbers.reduce((total, curValue) => {
+//         if (typeof curValue === "number") {
+//             return total + curValue;
+//         }
 
-        return total;
-    }, 0);
+//         return total;
+//     }, 0);
 
-    return result;
-}
+//     return result;
+// }
 
-console.log(calculateSumOfNumbers([10, "20", 100, {son: 10}, 66, true,35]));
+// console.log(calculateSumOfNumbers([10, "20", 100, {son: 10}, 66, true,35]));
 
 
 
