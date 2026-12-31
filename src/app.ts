@@ -22,6 +22,6 @@ app.set("view engine", "ejs");
 // BSSR: EJS
 
 app.use("/admin", routerAdmin); // SSR: EJS
-app.use("/", router); //REACT
+app.use("/", router); //SPA REACT
 
 export default app; //module.exports = app;

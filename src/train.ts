@@ -17,3 +17,8 @@
     GraphQL API
     RPC
  */
+
+/**
+        Traditional Frontend Development => BSSR(Admin) => EJS
+        Modern Frontend Development     => SPA(User) => REACT (library)
+     */
