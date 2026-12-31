@@ -12,28 +12,28 @@ restaurantController.goHome = (req: Request, res: Response) => {
     console.log("goHome"); // try/catch standardi
     // LOGIC
     // SERVICE MODEL kabi mantiqlar yoziladi. agar xatolik bo'lsa catchda tutib olinadi va xabar beriladi
-    res.send("Home Page");
+    res.render("home");
   } catch (err) {
     console.log("Error, goHome", err);
-  }
-};
-
-restaurantController.getLogin = (req: Request, res: Response) => {
-  try {
-    console.log("getLogin");
-    res.send("Login Page");
-    // send / json / redirect / end / render reponse types
-  } catch (err) {
-    console.log("Error, getLogin", err);
   }
 };
 
 restaurantController.getSignup = (req: Request, res: Response) => {
   try {
     console.log("getSignup");
-    res.send("Signup Page");
+    res.render("signup");
   } catch (err) {
     console.log("Error, getSignup", err);
+  }
+};
+
+restaurantController.getLogin = (req: Request, res: Response) => {
+  try {
+    console.log("getLogin");
+    res.render("login");
+    // send / json / redirect / end / render reponse types
+  } catch (err) {
+    console.log("Error, getLogin", err);
   }
 };
 
