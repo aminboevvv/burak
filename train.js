@@ -1,18 +1,33 @@
+// MITASK - Q
+
+// bu functionda kiritilgan property ibjectga tegishli yoki tegishli emasligini tekshirishi kerak
+
+
+
+function hasProperty(car, model) {
+    const keys = Object.keys(car);
+    return keys.includes(model)
+}
+
+console.log(hasProperty({car: "Mercedes", model: "CLS63"}, "car"));
+
+
+
 // MITASK- P
 
 // bu function da object qabul qilinib, shu object array sifatida qaytariilishi kerak 
 
-function objectToArray(obj) {
-    const result = []
+// function objectToArray(obj) {
+//     const result = []
 
-    for (const keys of Object.keys(obj)) {
-        const values = obj[keys]
-        result.push([keys, values])
-    }
-    return result;
-}
+//     for (const keys of Object.keys(obj)) {
+//         const values = obj[keys]
+//         result.push([keys, values])
+//     }
+//     return result;
+// }
 
-console.log(objectToArray({a: 10, b: 20}));
+// console.log(objectToArray({a: 10, b: 20}));
 
 
 
